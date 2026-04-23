@@ -1,0 +1,48 @@
+.insightwrap {
+  width: 100%;
+  /* border: 1px solid red; */
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 5px;
+}
+
+.overflowwrap {
+  /* border: 1px solid red; */
+  height: 100%;
+}
+
+.goodcard {
+  height: fit-content;
+  background-color: rgb(238, 243, 230);
+  border: 1px solid rgb(153, 168, 131);
+  border-radius: 20px;
+  padding: 24px;
+  box-sizing: border-box;
+  font-family: gotham;
+}
+.badcard {
+  height: 100px;
+
+  background-color: rgb(249, 227, 227);
+  border: 1px solid rgb(145, 74, 74);
+  border-radius: 20px;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.custominsight{
+  border:1px dashed grey;
+  height: 100px;
+  width: 100%;
+  border-radius: 24px;
+  margin-top: 10px;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  gap:5px;
+  align-items: center;
+}
+
+.custominsight span{
+  font-family: inter;
+}
