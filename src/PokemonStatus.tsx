@@ -1,4 +1,3 @@
-import { useState } from "react";
 import "./App.css";
 import { pokemonBaselineMeans, type StatMeans } from "./meandata";
 import { POKEMON_STAGE_MAP } from "./pokeevodata";
@@ -107,7 +106,6 @@ export default function PokemonStatus({ pokemon, species }: Props) {
     );
   }
 
-  const [avgbutton, setAvgbutton] = useState(0);
 
   const sprite =
     pokemon.sprites?.other?.["official-artwork"]?.front_default ||
